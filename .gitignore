@@ -1,0 +1,9 @@
+/.terraform
+/.terraform.lock.hcl
+/default_old
+/event.tfvars
+/main_old
+/provider.tf
+/terraform.tfstate
+/terraform.tfstate.backup
+/variables_old
